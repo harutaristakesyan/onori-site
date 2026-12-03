@@ -13,8 +13,8 @@ title_suffix: " — Onori"
 # The App Store link. Empty until the app is on the store: every button that
 # would lead there then reads "Coming soon" (see _includes/cta.html). Set both
 # values on launch day and every page follows.
-app_store_url: ""
-app_store_id: ""
+app_store_url: "https://apps.apple.com/app/onori-paycheck-budget-planner/id6837779280"
+app_store_id: "6837779280"
 
 # Nothing here needs Markdown processing; pages are hand-written HTML.
 markdown: kramdown
