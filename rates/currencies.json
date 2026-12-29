@@ -317,7 +317,7 @@
   {
     "iso_code": "IQD",
     "name": "Iraqi Dinar",
-    "symbol": "ع.د"
+    "symbol": "د.ع"
   },
   {
     "iso_code": "IRR",
@@ -422,7 +422,7 @@
   {
     "iso_code": "LYD",
     "name": "Libyan Dinar",
-    "symbol": "ل.د"
+    "symbol": "د.ل"
   },
   {
     "iso_code": "MAD",
@@ -757,7 +757,7 @@
   {
     "iso_code": "XAF",
     "name": "Central African CFA Franc",
-    "symbol": "CFA"
+    "symbol": "FCFA"
   },
   {
     "iso_code": "XCD",
@@ -777,12 +777,12 @@
   {
     "iso_code": "XOF",
     "name": "West African CFA Franc",
-    "symbol": "Fr"
+    "symbol": "FCFA"
   },
   {
     "iso_code": "XPF",
     "name": "CFP Franc",
-    "symbol": "₣"
+    "symbol": "F"
   },
   {
     "iso_code": "YER",
